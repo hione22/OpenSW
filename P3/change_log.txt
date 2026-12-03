@@ -1,0 +1,4 @@
+Thu Dec  3 16:57:57 KST 2026
+private.sh 생성
+Thu Dec  3 16:58:20 KST 2026
+권한을 500으로 변경
