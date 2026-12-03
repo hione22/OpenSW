@@ -1,4 +1,0 @@
-This is testtouch example01.txt 
-1
-2
-3
